@@ -529,6 +529,18 @@ Feature suggestions are welcome! Please provide:
 
 ---
 
+## 👤 Author
+
+**Zeyad Ahmed**
+
+- 📧 Email: [ziada00700@gmail.com](mailto:ziada00700@gmail.com)
+- 💼 LinkedIn: [linkedin.com/in/zeyad-ahmed-ab9595250](https://linkedin.com/in/zeyad-ahmed-ab9595250)
+- 📱 Phone: +20 1200249877
+
+Feel free to reach out for questions, collaboration opportunities, or feedback about the project!
+
+---
+
 ## 🙏 Acknowledgments
 
 This project leverages outstanding technologies and resources from the AI and legal communities:
