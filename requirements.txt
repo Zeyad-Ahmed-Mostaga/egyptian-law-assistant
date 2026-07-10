@@ -1,0 +1,33 @@
+# Egyptian Smart Legal Advisor — Python Dependencies
+
+# FastAPI and server
+fastapi>=0.109.0
+uvicorn[standard]>=0.27.0
+python-dotenv>=1.0.0
+
+# LangChain - use compatible versions
+langchain>=0.1.0
+langchain-community>=0.0.19
+langchain-core>=0.1.28
+langchain-text-splitters>=0.0.1
+
+# LangChain integrations
+langchain-groq>=0.0.1
+langchain-cohere>=0.1.0
+langchain-chroma>=0.1.0
+
+# Vector store
+chromadb>=0.4.22
+
+# Cohere SDK
+cohere>=5.5.0
+
+# PDF processing
+pdfplumber>=0.10.0
+
+# Arabic text processing
+arabic-reshaper>=3.0.0
+python-bidi>=0.4.2
+
+# Data models
+pydantic>=2.5.0

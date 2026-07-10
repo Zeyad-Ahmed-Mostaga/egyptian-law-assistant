@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>🏛️ المستشار القانوني المصري</title>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700&family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+    
+    <!-- Stylesheet -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- Loading Overlay -->
+    <div id="loadingOverlay" class="loading-overlay">
+        <div class="loading-content">
+            <div class="scales-icon">
+                <svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+                    <g class="scales-animation">
+                        <!-- Base -->
+                        <rect x="45" y="70" width="10" height="25" fill="var(--gold)"/>
+                        <!-- Beam -->
+                        <rect x="10" y="45" width="80" height="4" fill="var(--gold)"/>
+                        <!-- Left Pan -->
+                        <circle cx="20" cy="55" r="15" fill="none" stroke="var(--gold)" stroke-width="2"/>
+                        <line x1="20" y1="45" x2="20" y2="40" stroke="var(--gold)" stroke-width="2"/>
+                        <!-- Right Pan -->
+                        <circle cx="80" cy="55" r="15" fill="none" stroke="var(--gold)" stroke-width="2"/>
+                        <line x1="80" y1="45" x2="80" y2="40" stroke="var(--gold)" stroke-width="2"/>
+                        <!-- Center -->
+                        <circle cx="50" cy="45" r="5" fill="var(--gold)"/>
+                    </g>
+                </svg>
+            </div>
+            <h2>جاري تحميل نظام الذكاء الاصطناعي القانوني</h2>
+            <div class="loading-dots">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+            <p class="loading-status" id="loadingStatus">جاري التحقق من حالة النظام...</p>
+        </div>
+    </div>
+
+    <!-- Sidebar -->
+    <aside id="sidebar" class="sidebar">
+        <div class="sidebar-header">
+            <div class="logo">
+                <span class="logo-icon">🏛️</span>
+                <div class="logo-text">
+                    <h1>المستشار القانوني</h1>
+                    <p>نظام ذكاء اصطناعي للاستشارات القانونية</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="sidebar-content">
+            <!-- System Status -->
+            <div class="status-card">
+                <div class="status-header">
+                    <span class="status-label">حالة النظام</span>
+                    <span class="status-badge" id="statusBadge">
+                        <span class="status-dot"></span>
+                        <span class="status-text">جاري التحميل...</span>
+                    </span>
+                </div>
+            </div>
+
+            <!-- Legal Sources -->
+            <div class="section">
+                <h3 class="section-title">المصادر القانونية</h3>
+                <div class="sources-list" id="sourcesList">
+                    <div class="source-item loading">
+                        <span class="source-icon">📄</span>
+                        <span class="source-name">جاري التحميل...</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Vector DB Info -->
+            <div class="section">
+                <h3 class="section-title">قاعدة البيانات</h3>
+                <div class="info-card" id="vectorDbInfo">
+                    <div class="info-row">
+                        <span class="info-label">الحالة:</span>
+                        <span class="info-value" id="dbStatus">—</span>
+                    </div>
+                    <div class="info-row">
+                        <span class="info-label">عدد الأجزاء:</span>
+                        <span class="info-value" id="totalChunks">—</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- AI Models Info -->
+            <div class="section">
+                <h3 class="section-title">نماذج الذكاء الاصطناعي</h3>
+                <div class="info-card" id="modelsInfo">
+                    <div class="info-row">
+                        <span class="info-label">التضمين:</span>
+                        <span class="info-value small" id="embedModel">—</span>
+                    </div>
+                    <div class="info-row">
+                        <span class="info-label">إعادة الترتيب:</span>
+                        <span class="info-value small" id="rerankModel">—</span>
+                    </div>
+                    <div class="info-row">
+                        <span class="info-label">اللغة:</span>
+                        <span class="info-value small" id="llmModel">—</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="divider"></div>
+
+            <!-- Example Questions -->
+            <div class="section">
+                <h3 class="section-title">أمثلة للأسئلة</h3>
+                <div class="example-questions">
+                    <button class="example-btn" data-question="ما هي حقوق المتهم في الإجراءات الجنائية؟">
+                        <span class="example-icon">💬</span>
+                        <span class="example-text">ما هي حقوق المتهم في الإجراءات الجنائية؟</span>
+                    </button>
+                    <button class="example-btn" data-question="هل يجوز القبض على أحد بدون أمر قضائي؟">
+                        <span class="example-icon">💬</span>
+                        <span class="example-text">هل يجوز القبض على أحد بدون أمر قضائي؟</span>
+                    </button>
+                    <button class="example-btn" data-question="ما هي أحكام المسئولية عن الأشياء والحيوان؟">
+                        <span class="example-icon">💬</span>
+                        <span class="example-text">ما هي أحكام المسئولية عن الأشياء والحيوان؟</span>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <div class="sidebar-footer">
+            <button class="clear-btn" id="clearChatBtn">
+                <span class="clear-icon">🗑️</span>
+                <span>مسح المحادثة</span>
+            </button>
+        </div>
+    </aside>
+
+    <!-- Main Content -->
+    <main class="main-content">
+        <!-- Header -->
+        <header class="header">
+            <button class="menu-toggle" id="menuToggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <h2 class="header-title">🏛️ المستشار القانوني المصري</h2>
+            <div class="header-gradient"></div>
+        </header>
+
+        <!-- Chat Container -->
+        <div class="chat-container" id="chatContainer">
+            <!-- Welcome Screen -->
+            <div class="welcome-screen" id="welcomeScreen">
+                <div class="welcome-icon">⚖️</div>
+                <h2 class="welcome-title">مرحباً بك في المستشار القانوني المصري</h2>
+                <p class="welcome-subtitle">نظام ذكاء اصطناعي متخصص في القانون المصري</p>
+                
+                <div class="features">
+                    <div class="feature-card">
+                        <div class="feature-icon">📚</div>
+                        <h3>مصادر موثوقة</h3>
+                        <p>استناداً إلى الدستور المصري والقوانين الرسمية</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon">🎯</div>
+                        <h3>إجابات دقيقة</h3>
+                        <p>مشورة قانونية مدعومة بالنصوص القانونية</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon">⚡</div>
+                        <h3>استجابة فورية</h3>
+                        <p>إجابات سريعة باستخدام أحدث تقنيات الذكاء الاصطناعي</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Messages will be inserted here -->
+        </div>
+
+        <!-- Input Area -->
+        <div class="input-area">
+            <div class="input-container">
+                <textarea 
+                    id="questionInput" 
+                    class="question-input" 
+                    placeholder="اكتب سؤالك القانوني هنا..."
+                    rows="1"
+                    maxlength="1000"
+                ></textarea>
+                <button class="send-btn" id="sendBtn" disabled>
+                    <svg class="send-icon" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M22 2L11 13" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                        <path d="M22 2L15 22L11 13L2 9L22 2Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                </button>
+            </div>
+            <div class="input-footer">
+                <span class="char-counter">
+                    <span id="charCount">0</span> / 1000
+                </span>
+                <span class="keyboard-hint">Enter للإرسال • Shift+Enter لسطر جديد</span>
+            </div>
+        </div>
+    </main>
+
+    <!-- JavaScript -->
+    <script src="js/app.js"></script>
+</body>
+</html>
